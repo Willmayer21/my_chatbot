@@ -1,0 +1,11 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+myScan.json
+chats/
+
+TODO.txt
+zzz.txt
+test_folder/
